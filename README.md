@@ -1,82 +1,72 @@
-# FitFlow – Personalised Fitness & Wellness Dashboard
+FitFlow - Customised Wellness and Fitness Dashboard.
 
-## Project Brief
+Project Brief
 
-FitFlow is a personalised fitness and wellness web application built with ReactJS that demonstrates the principles of site personalisation by adapting its content, interface theme, and recommendations based on individual user preferences. The application guides new users through an intuitive onboarding flow where they provide their name, select a primary fitness goal (weight loss, muscle gain, flexibility, or general wellness), choose preferred content categories (workouts, nutrition, mindfulness, recovery, challenges, community), and pick a visual theme (dark or light mode). Based on these selections, the dashboard dynamically curates and displays relevant wellness content, greeting the user by name with time-of-day awareness, highlighting their chosen fitness focus, and filtering recommendations to match their interests — all persisted via localStorage so the experience is retained across sessions.
+The FitFlow is an individualised fitness and wellness web-based application created using ReactJS, illustrating the concept of site personalisation by modifying the content, interactive theme, and suggestions of an activity about the user interests. The app takes new users through a user-friendly onboarding process during which they will enter their name, a primary fitness goal (weight loss, muscle gain, flexibility, or general wellness), desired content types (workouts, nutrition, mindfulness, recovery, challenges, community), and a visual theme (dark mode or light mode). Through these selections, the dashboard will dynamically curate and showcase the content that brings about the relevant wellness content, greeting the user by name with awareness of the time of day, emphasizing the chosen focus of the fitness, and filtering recommendations to their preferences, which are all maintained through localStorage to ensure that the experience is maintained across sessions.
 
----
+Site Personalisement Report.
 
-## Site Personalisation Report
+Site Personalisation Purpose.
 
-### Purpose of Site Personalisation
+Personalisation in the FitFlow platform is meant to decrease the amount of information presented and enhance user engagement by only showing the content that is most relevant in regards to what a person wants to achieve in terms of fitness. Instead of displaying the same generic wellness page to all of the users, FitFlow customizes it to appear to a user interested in losing weight, showing calorie-friendly meal plans and HIIT workouts; or to a user interested in flexibility, using yoga classes and stretching challenges. This specific strategy will raise the chances of users engaging with the content, revisiting the site, and believing that the application really cares about and helps them on their own personal wellness path.
 
-The purpose of personalisation on the FitFlow platform is to reduce information overload and increase user engagement by presenting only the content that is most relevant to an individual's fitness goals and interests. Rather than showing every user the same generic wellness homepage, FitFlow tailors the experience so that a user focused on weight loss sees calorie-conscious meal guides and HIIT workouts, while a user interested in flexibility sees yoga flows and stretching challenges. This targeted approach increases the likelihood that users will interact with the content, return to the platform, and feel that the application truly understands and supports their personal wellness journey.
+Probably users Persona description.
 
-### Likely Users — Persona Outline
+Persona: Sarah 28, Young Professional.
 
-**Persona: Sarah, 28, Young Professional**
+Background: Works full-time in the corporate office and has very little free time during the weekdays.
+Technological comfort:Very comfortable with web-based and mobile-first design.
+Level of fitness: Intermediate- she does exercises 3-4 times a week but is not guided.
+Motivation: Desires to remain healthy and overcome stressful situations, yet gets overwhelmed because of the vast amount of generic fitness information on the internet.
+Pain points: Unwilling to scroll through irrelevant material (e.g. bodybuilding workouts when she cares about flexibility and mindfulness). She appreciates fast and edited suggestions that suit her lifestyle.
 
-- **Background**: Works full-time in a corporate office, has limited free time during weekdays.
-- **Tech comfort**: Highly comfortable with web applications and mobile-first design.
-- **Fitness level**: Intermediate — she exercises 3–4 times a week but lacks structured guidance.
-- **Motivation**: Wants to stay healthy and manage stress, but feels overwhelmed by the sheer volume of generic fitness content online.
-- **Pain points**: Doesn't want to scroll through irrelevant content (e.g., bodybuilding routines when she's interested in flexibility and mindfulness). She values quick, curated recommendations that fit her lifestyle.
+User Goals Assumption Hypothesis.
 
-### User Goals — Assumption & Hypothesis
+Hypothesis: When the content shown on the platform appeals to users (i.e. Sarah) directly in relation to their self-reported objectives and interests, versus displaying a single content feed, users will become more engaged with the platform.
 
-**Assumption**: Users like Sarah will engage more deeply with a fitness platform when the content displayed is directly aligned with their self-reported goals and interests, rather than presenting a one-size-fits-all content feed.
+Hypothesis: In case the web application prompts users about their fitness objectives and content preferences in the onboarding and applies them to filter and personalise the dashboard, then users will engage more with the recommended content, feel that the platform is of greater value, and are more likely to come back. In particular, we suggest that the personalised content recommendations will lead to an increase in the rate of the clicks on the content cards in comparison to the non-personalised variant of the same platform.
 
-**Hypothesis**: If the web application asks users about their fitness goals and content preferences during onboarding and uses those responses to filter and personalise the dashboard, then users will spend more time interacting with the recommended content, perceive the platform as more valuable, and be more likely to return. Specifically, we hypothesise that personalised content recommendations will result in a higher click-through rate on content cards compared to a non-personalised version of the same platform.
+The example is demonstrated to the user, working how.
 
-### How the Example Works for the User
+Upon her initial visit to FitFlow, Sarah is welcomed by an onboarding wizard that is presented in a clean and step by step:
 
-When Sarah first visits FitFlow, she is presented with a clean, step-by-step onboarding wizard:
+Name entry - She sends her name to her dashboard so that the dashboard welcomes her personally.
+Goal selection - She picks a goal of General Wellness as her major focus of fitness.
+Content interests -- She chooses Workouts, Mindfulness and Nutrition as the interests that she is interested in.
+Theme-- She uses Dark Mode in order to have a comfortable evening browsing.
 
-1. **Name entry** — She enters her name so the dashboard can greet her personally.
-2. **Goal selection** — She selects "General Wellness" as her primary fitness focus.
-3. **Content interests** — She picks "Workouts", "Mindfulness", and "Nutrition" as the categories she cares about.
-4. **Theme preference** — She chooses "Dark Mode" for comfortable evening browsing.
+Sarah is then redirected to her personalised dashboard within which she can view:
 
-After completing onboarding, Sarah is taken to her personalised dashboard where she sees:
+The introductory greeting: Good evening, Sarah with a subtitle calling her General Wellness goal.
+Stat cards that indicate the number of personalised recommendations she has, the number of categories she follows and the number of content she can access towards her objective.
+The goal banner with the focus of her General Wellness and the possibility of altering it.
+Filter chips to reduce the content to her chosen categories (Workouts, Mindfulness, Nutrition).
+Pre-selected suggestions such as "Daily Movement Routine" or "Stress Relief Breathing" or "Balanced Nutrition Blueprint" - all these are pertinent to her intentions.
 
-- A warm greeting: *"Good evening, Sarah 👋"* with a subtitle referencing her General Wellness goal.
-- **Stats cards** showing how many personalised recommendations she has, how many categories she follows, and total available content for her goal.
-- A **goal banner** highlighting her General Wellness focus with the ability to change it.
-- **Filter chips** to narrow content by her selected categories (Workouts, Mindfulness, Nutrition).
-- **Content cards** with curated recommendations like "Daily Movement Routine", "Stress Relief Breathing", and "Balanced Nutrition Blueprint" — all relevant to her goals.
+Should Sarah change her preferences (e.g. get interested in Recovery content as well), she can use the Preferences panel through the avatar icon, further customise her preferences and the dashboard personalises immediately to her requests. Her preferences are stored in localStorage and the following time she opens FitFlow, she is greeted with her own personalised experience without the need to re-onboard.
 
-If Sarah wants to update her preferences (e.g., she becomes interested in Recovery content too), she can open the **Preferences panel** from the avatar icon, adjust her selections, and the dashboard instantly re-personalises to reflect the changes. Her preferences persist in localStorage, so the next time she opens FitFlow, she sees her personalised experience immediately without re-onboarding.
+Getting Started
 
----
+Prerequisites
+Node.js (v18+)
+npm
 
-## Getting Started
-
-### Prerequisites
-- Node.js (v18+)
-- npm
-
-### Development
-```bash
+Development
 npm install
 npm run dev
-```
 
-### Production Build
-```bash
+Production Build
 npm run build
-```
 
-The production files will be output to the `dist/` directory.
+The output of the production files will be to the dist/ directory.
 
-### Deployment to Bitbucket Pages
-1. Run `npm run build`
-2. Copy the contents of `dist/` to the root of your Bitbucket Pages repository
-3. Push to the repository
+Bitbucket Pages Deployment.
+Run npm run build
+Clone the files in dist/ to the top of your Bitbucket Pages site.
+Push to the repository
 
----
-
-## Tech Stack
-- **ReactJS** (via Vite)
-- **Vanilla CSS** with CSS custom properties for theming
-- **localStorage** for preference persistence
-- **No external dependencies** beyond React
+Tech Stack
+ReactJS (via Vite)
+CSS custom properties to theme Vanilla CSS.
+preference persistence (localStorage).
+None of the external dependencies except React.
